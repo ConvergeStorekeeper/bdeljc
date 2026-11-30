@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+
+
+$ HEX_MODULUS=$(openssl rsa -pubin -in my_public_key.pem  -modulus | grep 'Modulus=' |  cut -d'=' -f 2)
+
+
+$ sudo apt update
+$ sudo apt install ruby
+
+$ ruby<<EOF
+p "$HEX_MODULUS".to_i(16).to_s(10)
+EOF
